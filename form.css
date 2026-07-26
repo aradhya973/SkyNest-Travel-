@@ -1,0 +1,486 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+
+    background:
+    linear-gradient(rgba(8,20,35,.55),rgba(8,20,35,.55)),
+    url("travel-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    overflow-x:hidden;
+}
+
+/* Glass Card */
+
+.booking-container{
+    width:100%;
+    max-width:900px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(22px);
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:28px;
+
+    padding:45px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.35),
+    inset 0 1px 1px rgba(255,255,255,.18);
+
+    position:relative;
+
+    overflow:hidden;
+
+    animation:fadeUp .8s ease;
+}
+
+/* Luxury Glow */
+
+.booking-container::before{
+
+content:"";
+
+position:absolute;
+
+top:-120px;
+left:-120px;
+
+width:260px;
+height:260px;
+
+background:rgba(56,189,248,.18);
+
+border-radius:50%;
+
+filter:blur(40px);
+
+}
+
+.booking-container::after{
+
+content:"";
+
+position:absolute;
+
+right:-100px;
+bottom:-100px;
+
+width:240px;
+height:240px;
+
+background:rgba(20,184,166,.18);
+
+border-radius:50%;
+
+filter:blur(45px);
+
+}
+
+/* Heading */
+
+.booking-container h1{
+
+text-align:center;
+
+font-size:40px;
+
+font-weight:800;
+
+color:#fff;
+
+letter-spacing:1px;
+
+margin-bottom:8px;
+
+position:relative;
+
+z-index:2;
+
+text-shadow:0 5px 15px rgba(0,0,0,.35);
+
+}
+
+.booking-container h1::after{
+
+content:"";
+
+display:block;
+
+width:90px;
+
+height:4px;
+
+margin:15px auto;
+
+border-radius:30px;
+
+background:linear-gradient(90deg,#38bdf8,#14b8a6,#22c55e);
+
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   Luxury Input Section
+=========================== */
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:22px;
+    position:relative;
+    z-index:2;
+}
+
+.input-group label{
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+    letter-spacing:.5px;
+    text-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+
+/* Input / Select / Textarea */
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+
+    width:100%;
+    padding:16px 18px;
+
+    background:rgba(255,255,255,.95);
+
+    border:2px solid transparent;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    color:#222;
+
+    outline:none;
+
+    transition:.35s;
+
+    box-shadow:
+    inset 0 2px 5px rgba(0,0,0,.05),
+    0 5px 12px rgba(0,0,0,.08);
+
+}
+
+/* Placeholder */
+
+.input-group input::placeholder,
+.input-group textarea::placeholder{
+
+color:#888;
+
+}
+
+/* Focus */
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus{
+
+border-color:#14b8a6;
+
+transform:translateY(-2px);
+
+box-shadow:
+0 10px 25px rgba(20,184,166,.25),
+0 0 0 4px rgba(20,184,166,.15);
+
+}
+
+/* Dropdown */
+
+.input-group select{
+
+appearance:none;
+-webkit-appearance:none;
+-moz-appearance:none;
+
+cursor:pointer;
+
+padding-right:50px;
+
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%230f766e' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5l6 6 6-6'/%3E%3C/svg%3E");
+
+background-repeat:no-repeat;
+
+background-position:right 18px center;
+
+background-size:18px;
+
+}
+
+.input-group select:hover{
+
+border-color:#38bdf8;
+
+}
+
+.input-group option{
+
+padding:12px;
+
+font-size:15px;
+
+}
+
+/* Textarea */
+
+.input-group textarea{
+
+resize:none;
+
+min-height:120px;
+
+}
+
+/* Price & Total */
+
+#price,
+#total{
+
+background:linear-gradient(135deg,#e0fdf4,#ecfeff);
+
+font-weight:700;
+
+font-size:17px;
+
+color:#0f766e;
+
+border:2px solid rgba(20,184,166,.3);
+
+}
+
+/* ===========================
+   Luxury Book Button
+=========================== */
+
+.book-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#0f766e,#14b8a6,#38bdf8);
+
+    background-size:250% 250%;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    cursor:pointer;
+
+    transition:.4s ease;
+
+    box-shadow:0 12px 25px rgba(15,118,110,.35);
+
+    animation:gradientMove 6s ease infinite;
+
+}
+
+.book-btn:hover{
+
+    transform:translateY(-5px) scale(1.02);
+
+    box-shadow:0 20px 40px rgba(20,184,166,.45);
+
+}
+
+.book-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#dbeafe;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(#14b8a6,#38bdf8);
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+.input-group{
+
+    animation:slideUp .6s ease forwards;
+
+}
+
+.input-group:nth-child(1){animation-delay:.05s;}
+.input-group:nth-child(2){animation-delay:.10s;}
+.input-group:nth-child(3){animation-delay:.15s;}
+.input-group:nth-child(4){animation-delay:.20s;}
+.input-group:nth-child(5){animation-delay:.25s;}
+.input-group:nth-child(6){animation-delay:.30s;}
+.input-group:nth-child(7){animation-delay:.35s;}
+.input-group:nth-child(8){animation-delay:.40s;}
+.input-group:nth-child(9){animation-delay:.45s;}
+.input-group:nth-child(10){animation-delay:.50s;}
+.input-group:nth-child(11){animation-delay:.55s;}
+.input-group:nth-child(12){animation-delay:.60s;}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+/* ===========================
+   Mobile Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.booking-container{
+
+    padding:28px;
+
+    border-radius:20px;
+
+}
+
+.booking-container h1{
+
+    font-size:30px;
+
+}
+
+.input-group label{
+
+    font-size:14px;
+
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+
+    font-size:15px;
+
+    padding:14px;
+
+}
+
+.book-btn{
+
+    font-size:17px;
+
+    padding:16px;
+
+}
+
+}

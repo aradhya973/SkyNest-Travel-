@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Booking</title>
+    <link rel="stylesheet" href="skynest.css">
+</head>
+
+<body>
+
+<section class="page-banner">
+    <h1>My Booking</h1>
+</section>
+
+<section class="container">
+
+    <div class="card" id="bookingDetails">
+
+    </div>
+
+</section>
+
+<script>
+
+const booking = JSON.parse(localStorage.getItem("booking"));
+
+const details = document.getElementById("bookingDetails");
+
+if(booking){
+
+details.innerHTML = `
+
+<h2>Your Booking Details</h2>
+
+<p><strong>👤 Full Name:</strong> ${booking.name}</p>
+
+<p><strong>📧 Email:</strong> ${booking.email}</p>
+
+<p><strong>📞 Phone Number:</strong> ${booking.phone}</p>
+
+<p><strong>📍 Source:</strong> ${booking.source}</p>
+
+<p><strong>🎯 Destination:</strong> ${booking.destination}</p>
+
+<p><strong>📅 Travel Date:</strong> ${booking.travelDate}</p>
+
+<p><strong>📅 Return Date:</strong> ${booking.returnDate}</p>
+
+<p><strong>🚍 Mode of Travel:</strong> ${booking.travelMode}</p>
+
+<p><strong>👨‍👩‍👧 Travelers:</strong> ${booking.travellers}</p>
+
+<p><strong>🏠 Address:</strong> ${booking.address}</p>
+
+<br>
+
+<button id="cancelBtn">Cancel Booking</button>
+
+`;
+
+document.getElementById("cancelBtn").addEventListener("click",function(){
+
+    if(confirm("Are you sure you want to cancel your booking?")){
+
+        localStorage.removeItem("booking");
+
+        location.reload();
+
+    }
+
+});
+
+}else{
+
+details.innerHTML = `
+
+<h2>No Booking Found</h2>
+
+<p>Your booked tours will appear here.</p>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>

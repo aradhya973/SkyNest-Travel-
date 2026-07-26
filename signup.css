@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("travel-bg.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width:950px;
+    max-width:95%;
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+/* Left Side */
+
+.left{
+    flex:1;
+    background:rgba(15,118,110,.35);
+    color:#fff;
+    text-align:center;
+    padding:45px 30px;
+}
+
+.left h1{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.left p{
+    font-size:16px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.left img{
+    width:100%;
+    max-width:350px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+/* Right Side */
+
+.right{
+    flex:1;
+    background:#fff;
+    padding:40px 35px;
+}
+
+.right h2{
+    text-align:center;
+    color:#0f766e;
+    font-size:32px;
+    margin-bottom:25px;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:18px;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#0f766e;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 15px 14px 45px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box input:focus{
+    border-color:#0f766e;
+}
+
+/* Button */
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    background:#0f766e;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#0b5d56;
+    transform:translateY(-3px);
+}
+
+/* Login Link */
+
+.signup{
+    text-align:center;
+    margin-top:20px;
+    font-size:15px;
+}
+
+.signup a{
+    text-decoration:none;
+    color:#0f766e;
+    font-weight:600;
+}
+
+.signup a:hover{
+    text-decoration:underline;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.left{
+    display:none;
+}
+
+.right{
+    width:100%;
+    padding:30px 25px;
+}
+
+.right h2{
+    font-size:28px;
+}
+
+}

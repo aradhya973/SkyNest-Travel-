@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skynest Travel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <!-- navbar -->
+        <section class="navbar">
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-plane"></i>
+            <h2>SkyNest<span>Travels</span></h2>
+        </div>
+
+        <ul>
+            
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="form.html">Book Now</a></li>
+            <li><a href="booking.html">My Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        <button class="login" id="loginBtn" onclick="window.location.href='login.html'">
+    Login
+</button>
+
+<div id="userBox" style="display:none; align-items:center; gap:10px;">
+
+    <i class="fa-solid fa-circle-user" style="font-size:28px;color:white;"></i>
+
+    <span id="userName" style="color:white;font-weight:600;"></span>
+
+    <button onclick="logout()" class="login">
+        Logout
+    </button>
+
+</div>
+    </nav>
+    <!-- hero-section -->
+        <div class="hero-section">
+            <div class="hero-msg">
+                
+        <div class="overlay">
+
+            <h1>Explore The World With<br> SkyNest Travels</h1>
+
+            <p>Discover beautiful destinations & unforgettable experiences.</p>
+
+            <a href="packages.html" class="bttn">Tour Packages</a>
+
+        </div>
+            </div>
+        </div>
+
+        <div class="travel-source-sec">
+            <section class="section">
+    <h2>🌍 Featured Destinations </h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="kokan.jpg" alt="">
+            <div class="card-content kokan-adventure">
+                <h3>Kokan Adventure</h3>
+                <p>Experience breathtaking seasand beautiful view.</p>
+                <a href="kokan.html" class="btn">Explore</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="kashmir.jpg" alt="">
+            <div class="card-content bali-escape">
+                <h3>Kashmir Retreat</h3>
+                <p>Experience the natural beauty of Kashmir with unforgettable views.</p>
+                <a href="kashmir.html" class="btn">Explore</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="ladakh.jpg" alt="">
+            <div class="card-content bali-escape">
+                <h3>Ladakh Expedition</h3>
+                <p>Discover the stunning landscapes of Ladakh with unforgettable experiences.</p>
+                <a href="ladakh.html" class="btn">Explore</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="shimla.jpg" alt="">
+            <div class="card-content bali-escape">
+                <h3>Shimla Getaway</h3>
+                <p>Experience the charm of the hill station with breathtaking views.</p>
+                <a href="shimla.html" class="btn">Explore</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="section">
+    <h2>✈️ Travel Tips & Guides </h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="travel.jpg" alt="">
+            <div class="card-content">
+                <h3>10 Places You Must Visit</h3>
+                <p>Discover hidden gems and unforgettable destinations.</p>
+                <a href="places.html" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="places.webp" alt="">
+            <div class="card-content">
+                <h3>Travel Smart Tips</h3>
+                <p>Save money and travel comfortably with these tips.</p>
+                <a href="travel-tips.html" class="btn">Read More</a>
+            </div>
+        </div>
+    </div>
+       <div class="footer">
+        <div class="footer-box">
+           <h3>About Us</h3>
+            <p>Skynest Travels helps you discover breathtaking destinations and unforgettable travel experiences around the world.</p>
+        </div>
+        <div class="footer-box">
+           <h3>Quick Links</h3>
+           <a href="index.html">Home</a>
+           <a href="packages.html">Tours</a>
+           <a href="blogs.html">Blogs</a>
+         </div>
+
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p>📍 Mumbai, India</p>
+        <p>📞 +91 01234 56789</p>
+        <p>✉️ support@skynest.com</p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+    <div class="copyright">
+    © 2026 SkyNest Travels| Explore Beyond Borders 🌍
+     </div>
+    </header>
+    <script>
+window.onload = function () {
+
+    const loginBtn = document.getElementById("loginBtn");
+    const userBox = document.getElementById("userBox");
+    const userName = document.getElementById("userName");
+
+    if(localStorage.getItem("login") === "true"){
+
+        loginBtn.style.display = "none";
+        userBox.style.display = "flex";
+        userName.innerHTML = localStorage.getItem("username");
+
+    }else{
+
+        loginBtn.style.display = "inline-block";
+        userBox.style.display = "none";
+
+    }
+
+}
+
+// Logout Function
+function logout(){
+
+    if(confirm("Do you want to logout?")){
+
+        localStorage.removeItem("login");
+        localStorage.removeItem("username");
+        localStorage.removeItem("email");
+
+        alert("Logged Out Successfully!");
+
+        location.reload();
+
+    }
+
+}
+</script>
+</body>
+</html>
